@@ -73,6 +73,12 @@ Copiar código
 
 ---
 
+##🌍 Visualize Online
+
+O projeto está disponível no GitHub Pages:
+https://github.com/seu-usuario/projeto-interfaces-web-css3
+---
+
 ## 👩‍💻 Autoria
 
 Desenvolvido por Fernanda Noguera Soler
@@ -80,5 +86,6 @@ Desenvolvido por Fernanda Noguera Soler
 💻 Estudante de Análise e Desenvolvimento de Sistemas
 GitHub: https://github.com/FernandaSoler  
 LinkedIn: https://linkedin.com/in/fernanda-noguera-soler-future-dev
+
 
 ---
