@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - CSS3</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <h2 class="logo">Meu<span>Portfólio</span></h2>
+
+            <nav class="menu">
+                <a href="index.html" class="active">Início</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero container">
+        <span class="badge">EXPERIÊNCIA PRÁTICA II</span>
+        <h1>Construindo Interfaces Web Modernas <br> com <span class="text-primary">CSS3</span></h1>
+
+        <p>
+            Este projeto demonstra um sistema de design completo, layout responsivo com CSS Grid e Flexbox,
+            componentes reutilizáveis e navegação acessível.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="projetos.html" class="btn btn-primary">Ver projetos</a>
+            <a href="contato.html" class="btn btn-outline">Saiba mais</a>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+        <div class="modal-backdrop"></div>
+
+        <div class="modal-dialog">
+            <h3 id="modal-title">Exemplo de Modal</h3>
+
+            <p>Este modal demonstra um componente de feedback reutilizável em diferentes páginas.</p>
+
+            <button class="btn btn-primary btn-fechar-modal">Entendi</button>
+        </div>
+    </div>
+
+    <!-- Botão para abrir modal -->
+    <div class="container center">
+        <button class="btn btn-primary btn-abrir-modal">Abrir Modal</button>
+    </div>
+
+    <!-- CARDS DESTACADOS -->
+    <section class="container projetos-destaque">
+        <h2>Projetos em destaque</h2>
+
+        <div class="grid-3">
+            <div class="card">
+                <span class="tag green">WEB</span>
+                <h3>Landing Page Responsiva</h3>
+                <p>Página inicial utilizando CSS Grid.</p>
+            </div>
+
+            <div class="card">
+                <span class="tag blue">DASHBOARD</span>
+                <h3>Painel Administrativo</h3>
+                <p>Controle de dados com Flexbox + Grid.</p>
+            </div>
+
+            <div class="card">
+                <span class="tag yellow">FORMULÁRIOS</span>
+                <h3>Formulário Acessível</h3>
+                <p>Campos com validação visual e boas práticas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <p>Desenvolvido por Fernanda Noguera Soler</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
